@@ -1,0 +1,12 @@
+{
+  "name": "chai-css-utility",
+  "version": "1.0.0",
+  "description": "ChaiCSS is a lightning-fast, zero-build, client-side CSS utility engine. It supports more than 2500+ classes and over 120+ css properties . It acts as a runtime interpreter that reads Tailwind-style utility classes directly from your DOM and instantly injects them as inline styles.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "chaicss.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
